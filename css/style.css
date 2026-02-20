@@ -1,0 +1,10 @@
+ body {
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    height: 100vh;
+    margin: 0;
+    /* Campuran Hitam pekat ke Ungu Tua */
+    background: linear-gradient(135deg, #000000 0%, #2d1b4e 100%); 
+    font-family: 'Inter', sans-serif;
+}
